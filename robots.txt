@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dejanticait2026.github.io/DejanTicaIT2026/sitemap.xml
